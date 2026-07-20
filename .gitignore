@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Browser and test artifacts
+.wdm/
+*.log
+screenshots/
+
+# Data exports
+*.csv
+*.xlsx
+*.json
+output/
+data/
+
+# Local config
+.env
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
